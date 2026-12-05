@@ -13,12 +13,15 @@
 
 <h2><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px> about me </h2>
 
-I am a backend developer specialized in creating scalable and high-performance applications, implementing and optimizing databases in PostgreSQL, Oracle and SQL Server. Additionally, I have skills in frontend development, which allows me to collaborate on full-stack projects effectively.
-My technical skills include proficiency in languages ​​such as Java, JavaScript, PHP, Python and SQL, as well as experience using Docker for deployments and Git for version control. I have worked on database modeling, business process diagramming and the application of agile (Scrum, Kanban) and traditional methodologies to ensure efficient project delivery.
-
-In addition to my technical skills, I am proficient in Windows and Linux operating systems, networking and communication. My ability to interact effectively with clients, users and technical teams has allowed me to contribute significantly to the success of software, management and service projects.
-
-I am committed to continuous learning and improving my skills to meet new technological challenges.
+I'm a **Full Stack Developer** focused on backend. I build scalable, secure and maintainable web applications with **Java (Spring Boot)** and **Python (FastAPI)**, and modern interfaces with **Angular** and **React**.
+ 
+- 🏗️ I work with **hexagonal architecture**, **microservices** and **REST APIs** (JWT, role-based access control)
+- 🐳 I deploy with **Docker**, **Kubernetes** and **CI/CD pipelines**
+- 🗄️ I design and optimize databases in **PostgreSQL, MySQL, SQL Server and Oracle**
+- 🤖 I automate processes with **Selenium and Pandas**, and integrate AI into business systems
+- 📐 I apply **SOLID**, **Clean Code**, design patterns and **Scrum**
+- 🎓 Software Engineering student (coursework completed) at Institución Universitaria EAM
+- 🌱 Always learning: currently improving my skills in cloud and DevOps
 
 <br>
 
